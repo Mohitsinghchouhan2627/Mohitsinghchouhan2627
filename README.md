@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Mohitsinghchouhan2627/Mohitsinghchouhan2627/main/assets/profile-banner.svg" width="100%" alt="Mohit Singh Chouhan - Profile Banner"/>
+</div>
 
 <div align="center">
 
