@@ -60,4 +60,10 @@ I enjoy creating clean, responsive websites and exploring modern web technologie
 
 *Build thoughtfully. Learn continuously. Improve every day.*
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Mohitsinghchouhan2627/Mohitsinghchouhan2627/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+</div>
+
+
+
 </div>
