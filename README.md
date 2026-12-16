@@ -1,72 +1,48 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Mohitsinghchouhan2627/Mohitsinghchouhan2627/main/assets/profile-banner.svg" width="100%" alt="Mohit Singh Chouhan - Profile Banner"/>
-</div>
+<img src="https://raw.githubusercontent.com/Mohitsinghchouhan2627/Mohitsinghchouhan2627/main/assets/hero.svg" width="100%" alt="Mohit Singh Chouhan, frontend developer"/>
 
-<div align="center">
+<p align="center">
+  <a href="https://mohitsinghchouhan2627.github.io/Mohit-portfolio_/"><img src="https://img.shields.io/badge/Portfolio-8B7CF6?style=for-the-badge" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/mohit-singh-chouhan-28804a371"><img src="https://img.shields.io/badge/LinkedIn-14112B?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:mohitsinghchouhan677@gmail.com"><img src="https://img.shields.io/badge/Email-14112B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&pause=1300&color=A78BFA&center=true&vCenter=true&width=750&height=50&lines=Hi%2C+I'm+Mohit+Singh+Chouhan;Frontend+Developer;Learning+Backend+Development;Building+Modern+Web+Experiences" alt="Animated introduction"/>
+## About
 
-<br/>
+I build clean, responsive websites with HTML, CSS and JavaScript. Right now I’m strengthening my JavaScript and learning backend development, with the goal of becoming a full stack developer. I also care about UI/UX.
 
-**Frontend Developer | Learning Backend Development**
+## Featured work
 
-Building responsive and user-friendly web experiences.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Mohitsinghchouhan2627/LEARN--HTML--BY--MOHIT-">Learn HTML with Mohit</a></h3>
+<p>A beginner-to-advanced HTML course: 39 lessons, 5 projects, exercises and interview questions.</p>
+<p><a href="https://github.com/Mohitsinghchouhan2627/LEARN--HTML--BY--MOHIT-">View code</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Mohitsinghchouhan2627/Mohit-portfolio_">Personal Portfolio</a></h3>
+<p>My developer portfolio, built with HTML, CSS and JavaScript.</p>
+<p><a href="https://mohitsinghchouhan2627.github.io/Mohit-portfolio_/">Live site</a> | <a href="https://github.com/Mohitsinghchouhan2627/Mohit-portfolio_">View code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Mohitsinghchouhan2627/real-estate-project">Luxury Real Estate</a></h3>
+<p>A multi-page real estate website with structured layouts, built with HTML5 and CSS3.</p>
+<p><a href="https://github.com/Mohitsinghchouhan2627/real-estate-project">View code</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Mohitsinghchouhan2627/consulting-website-by-html-">Consulting Website</a></h3>
+<p>A consulting website built during my internship.</p>
+<p><a href="https://github.com/Mohitsinghchouhan2627/consulting-website-by-html-">View code</a></p>
+</td>
+</tr>
+</table>
 
-<br/>
+## Toolbox
 
-<a href="https://github.com/Mohitsinghchouhan2627">GitHub</a>
-&nbsp; • &nbsp;
-<a href="https://www.linkedin.com/in/mohit-singh-chouhan-28804a371">LinkedIn</a>
-&nbsp; • &nbsp;
-<a href="https://mohitsinghchouhan2627.github.io/Mohit-portfolio_/">Portfolio</a>
+<p><img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, Git, GitHub, VS Code"/></p>
 
-</div>
+## Activity
 
----
-
-## About Me
-
-I'm Mohit Singh Chouhan, a developer from Ratlam, India.
-
-I enjoy creating clean, responsive websites and exploring modern web technologies. My current focus is frontend development, while I'm learning backend development to grow into a Full Stack Developer.
-
-- Currently working with **HTML, CSS and JavaScript**
-- Learning **Backend Development**
-- Interested in **Full Stack Development and UI/UX**
-- Focused on building practical projects and improving my skills.
-
----
-
-## Selected Projects
-
-| Project | Description |
-|---|---|
-| [Personal Portfolio](https://github.com/Mohitsinghchouhan2627/Mohit-portfolio_) | My personal developer portfolio. |
-| [Real Estate Project](https://github.com/Mohitsinghchouhan2627/real-estate-project) | Frontend real estate website using HTML and CSS. |
-| [Consulting Website](https://github.com/Mohitsinghchouhan2627/consulting-website-by-html-) | Website project created during an internship. |
-
-[Explore all my repositories →](https://github.com/Mohitsinghchouhan2627?tab=repositories)
-
----
-
-## Technologies
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" alt="Technologies"/>
-
-</div>
-
----
-
-<div align="center">
-
-*Build thoughtfully. Learn continuously. Improve every day.*
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Mohitsinghchouhan2627/Mohitsinghchouhan2627/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
-</div>
-
-
-
-</div>
+<img src="https://raw.githubusercontent.com/Mohitsinghchouhan2627/Mohitsinghchouhan2627/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution graph snake animation"/>
