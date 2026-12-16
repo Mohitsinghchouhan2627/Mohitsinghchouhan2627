@@ -1,1 +1,34 @@
+# Generates the contribution snake from your REAL contribution calendar.
+# If you already have a working snake workflow, keep it and only copy the
+# colour options from the "outputs" line below if you want the purple/blue look.
+name: Generate Snake
 
+on:
+  schedule:
+    - cron: "0 */12 * * *"   # every 12 hours
+  workflow_dispatch:          # lets you run it manually from the Actions tab
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Build snake SVG
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=#38bdf8&color_dots=#161b22,#3b1d6e,#6d28d9,#8b5cf6,#c4b5fd
+
+      - name: Publish to the "output" branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
